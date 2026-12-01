@@ -29,5 +29,5 @@
 ## 直近のラン
 
 <!-- loop:last-run -->
-- 2026-11-30 11:19 `capture(feeds)` — 新規 10 / 重複 10 / 失敗 1 (`vault/40-runs/2026-11-30-run-9c749e8fe2.md`)
+- 2026-12-01 18:39 `capture(feeds)` — 新規 10 / 重複 10 / 失敗 1 (`vault/40-runs/2026-12-01-run-ac2e4c0bd0.md`)
 <!-- /loop:last-run -->
